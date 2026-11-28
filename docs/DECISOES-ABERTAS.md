@@ -4,7 +4,7 @@ Cada item tem uma **proposta padrão** já aplicada na spec e nos testes. Respon
 
 | # | Decisão | Proposta padrão | Por quê |
 |---|---|---|---|
-| 1 | Nome do projeto / repo | `atende-fisioterapia` (pasta e futuro repo `inematds/atende-fisioterapia`) | regra: repo = nome da pasta |
+| 1 | Nome do projeto / repo | `atende-fisioterapia` (pasta e futuro repo `linnoff88-dev/atende-fisioterapia`) | regra: repo = nome da pasta |
 | 2 ⚠ | Linguagem | **Python 3, só biblioteca padrão** (`http.server` + `sqlite3`), igual ao atende-clinica | reaproveita o molde pronto; testes são caixa-preta (HTTP/CLI), então outra pilha não os invalida — mas aí ajusto `verificar-limites.sh`, `goal.md` e `prompt.md` antes de congelar |
 | 3 | Canais | chat web + WhatsApp pela Evolution (simulado quando não configurado); equipe pelo Telegram | mesma resposta do atende-clinica (05/10) |
 | 4 ⚠ | Retorno | **sem `retorno_dias` por serviço**: o retorno (reavaliação) nasce quando o plano de tratamento é concluído, em `última sessão + reavaliacao_dias` (30) | na fisio o retorno é a reavaliação ao fim do pacote; um mecanismo só evita dois avisos sobre a mesma coisa |
@@ -32,7 +32,7 @@ Cada item tem uma **proposta padrão** já aplicada na spec e nos testes. Respon
 - Quem **revisa o conteúdo clínico** (12 exercícios, palavras de alerta, limiar de dor) antes de ir para paciente? Posso deixar um checklist na página `/equipe`.
 - O paciente que abandona deve receber **alguma mensagem automática** (hoje não: só a equipe é avisada)? Se sim, é ⚠ (spec §24 e um teste).
 - Os vídeos MP4: renderizar **na sua máquina** e copiar para a VPS, ou instalar Node/Chromium na VPS e rodar lá?
-- Página `/equipe` só funcional (padrão) ou já com o visual INEMA?
+- Página `/equipe` só funcional (padrão) ou já com o visual ARCKHé AI?
 - Isto é **produto para implantar em clínicas** (kit do Raio-X) ou **projeto aberto/curso**? Muda o que vem depois do v1 (guia, licença, deploy), não o v1.
 
 ## Resposta do dono (19/10/2026)

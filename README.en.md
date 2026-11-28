@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Atende Fisioterapia](guia/assets/banner.jpg)](https://inematds.github.io/atende-fisioterapia/guia/)
+[![Atende Fisioterapia](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/atende-fisioterapia/guia/)
 
 ## 📖 User guide
 
-Landing page and step-by-step guide (PT/EN/ES): **https://inematds.github.io/atende-fisioterapia/guia/** · [English](https://inematds.github.io/atende-fisioterapia/guia/en/) · [Español](https://inematds.github.io/atende-fisioterapia/guia/es/)
+Landing page and step-by-step guide (PT/EN/ES): **https://linnoff88-dev.github.io/atende-fisioterapia/guia/** · [English](https://linnoff88-dev.github.io/atende-fisioterapia/guia/en/) · [Español](https://linnoff88-dev.github.io/atende-fisioterapia/guia/es/)
 
 🎬 Video: https://www.youtube.com/watch?v=Pir0ezbdVgk
 

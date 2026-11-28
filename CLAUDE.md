@@ -2,7 +2,7 @@
 
 Sistema de atendimento ao paciente para uma clínica de fisioterapia: agenda, confirmação, lista de espera, plano de tratamento (abandono/reavaliação), exercícios prescritos com SVG animado e lembrete, adesão e dor, FAQ, fila humana, emergência, campanhas com trava COFFITO/LGPD e exportação para o Painel do Raio-X de Margem. Derivado do `~/projetos/atende-clinica`.
 
-- Repo local (sem remoto ainda). Autor de commit: `inematds <inematds@gmail.com>` (config local).
+- Repo local (sem remoto ainda). Autor de commit: `linnoff88-dev <linnoff88-dev@gmail.com>` (config local).
 - **Contrato:** `docs/ESPECIFICACAO.md` (o bloco "O que muda em relação ao atende-clinica" resume as diferenças). Testes caixa-preta em `tests/` (pytest sobe `./atende serve --porta 0`). Contrato e testes são **protegidos** durante a execução longa — só humano altera, e aí recongela o hash.
 - Decisões pendentes: `docs/DECISOES-ABERTAS.md`. Relação com o Raio-X: `docs/MAPA-RAIO-X.md`.
 - Execução longa: `longrun/2026-10-05-fisio-v1/` (método em `~/projetos/execucao-longa`). Passo a passo para rodar: `README.md`, seção "Como rodar no seu ambiente".

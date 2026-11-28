@@ -12,8 +12,8 @@
 5. `docker build` + healthcheck real do container (docker é pré-requisito: ausente = falha, não "pulado").
 Saída: INDEPENDENTE OK (com as linhas "PULADO", se houver), ou a lista do que falhou.
 
-Armadilhas medidas em 05/10/2026 nesta máquina: o chromium do snap NÃO grava em /tmp (tmp privado do snap) — os
-quadros vão numa pasta dentro do repo; o chrome-headless-shell do Playwright NÃO avança a animação CSS com
+Armadilhas medidas em 05/10/2026 nesta máquina: o chromium do snap NãO grava em /tmp (tmp privado do snap) — os
+quadros vão numa pasta dentro do repo; o chrome-headless-shell do Playwright NãO avança a animação CSS com
 --virtual-time-budget (quadros iguais) — só o `chrome` completo serve.
 """
 import json
@@ -218,7 +218,7 @@ def binario_chromium():
         exe = shutil.which(nome)
         if exe:
             return exe
-    # Chrome completo baixado pelo Playwright. NÃO usar o chrome-headless-shell: não avança a animação (quadros iguais).
+    # Chrome completo baixado pelo Playwright. NãO usar o chrome-headless-shell: não avança a animação (quadros iguais).
     for p in sorted(pathlib.Path.home().glob(".cache/ms-playwright/chromium-*/chrome-linux*/chrome")):
         if p.is_file():
             return str(p)

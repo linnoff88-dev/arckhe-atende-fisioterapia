@@ -112,7 +112,7 @@ def rodar(c, t):
         if not itens or c.db.execute("SELECT 1 FROM saida WHERE paciente_id=? AND tipo='exercicio' AND substr(quando,1,10)=?", (pid, t.date().isoformat())).fetchone():
             continue
         texto = '\n'.join(linha(i) + (' — ' + i['observacao'] if i['observacao'] else '') for i in itens)
-        total += enviar(c, pid, 'exercicio', texto + '\nResponda FIZ, NÃO FIZ ou a dor de 0 a 10.', quando=t)
+        total += enviar(c, pid, 'exercicio', texto + '\nResponda FIZ, NãO FIZ ou a dor de 0 a 10.', quando=t)
     return total
 
 
