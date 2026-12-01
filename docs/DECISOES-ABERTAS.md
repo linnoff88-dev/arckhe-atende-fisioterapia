@@ -32,7 +32,7 @@ Cada item tem uma **proposta padrão** já aplicada na spec e nos testes. Respon
 - Quem **revisa o conteúdo clínico** (12 exercícios, palavras de alerta, limiar de dor) antes de ir para paciente? Posso deixar um checklist na página `/equipe`.
 - O paciente que abandona deve receber **alguma mensagem automática** (hoje não: só a equipe é avisada)? Se sim, é ⚠ (spec §24 e um teste).
 - Os vídeos MP4: renderizar **na sua máquina** e copiar para a VPS, ou instalar Node/Chromium na VPS e rodar lá?
-- Página `/equipe` só funcional (padrão) ou já com o visual ARCKHé AI?
+- Página `/equipe` só funcional (padrão) ou já com o visual ARCKHÉ AI?
 - Isto é **produto para implantar em clínicas** (kit do Raio-X) ou **projeto aberto/curso**? Muda o que vem depois do v1 (guia, licença, deploy), não o v1.
 
 ## Resposta do dono (19/10/2026)
