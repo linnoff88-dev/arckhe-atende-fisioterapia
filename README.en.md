@@ -14,7 +14,7 @@ Patient service for **a physiotherapy clinic**, in Python 3 using only the stand
 
 The full contract is in `docs/ESPECIFICACAO.md`. The patient chat lives at `/`, the staff page at `/equipe`, and each exercise at `/exercicios/<id>`. The bot never gives clinical guidance: it only explains what the physiotherapist prescribed and hands everything else to the staff.
 
-Sibling project (template): [`atende-clinica`](../atende-clinica). Differences are summarized at the beginning of the specification.
+Sibling project (template): [`atende-clinica`](https://linnoff88-dev.github.io/arckhe-atende-fisioterapia/). Differences are summarized at the beginning of the specification.
 
 ## Structure
 

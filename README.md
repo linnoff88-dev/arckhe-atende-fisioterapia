@@ -14,7 +14,7 @@ Atendimento ao paciente de **uma clínica de fisioterapia**, em Python 3 só com
 
 O contrato completo está em `docs/ESPECIFICACAO.md`. O chat do paciente fica em `/`, a página da equipe em `/equipe` e cada exercício em `/exercicios/<id>`. O bot nunca dá orientação clínica: explica só o que o fisioterapeuta prescreveu e passa o resto para a equipe.
 
-Projeto irmão (molde): [`atende-clinica`](../atende-clinica). Diferenças resumidas no início da especificação.
+Projeto irmão (molde): [`atende-clinica`](https://linnoff88-dev.github.io/arckhe-atende-fisioterapia/). Diferenças resumidas no início da especificação.
 
 ## Estrutura
 
